@@ -10,5 +10,6 @@ scipy==1.16.1
 tensorboard==2.20.0
 tensorboard-data-server==0.7.2
 tensorflow==2.20.0
+tensorflow-addons==0.21.0
 
 
